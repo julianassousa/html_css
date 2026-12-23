@@ -14,18 +14,44 @@ body {
     width: 100vw;
 }
 
+/*Nesse exemplo o header vai ser o container pai*/
+
 header {
     background-color: gray;
     color: white;
     padding: 10px;
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
 }
 
 header > h1 {
     border: 1px dotted black;
+    flex: 0 1 150px;
 }
 
 header > nav {
     border: 1px dotted black;
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-end;
+}
+
+header > nav > a {
+    background-color: rgb(53, 53, 72);
+    color: white;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+}
+
+header > nav > a:hover {
+    background-color: rgb(76, 76, 104);
 }
 
 main {
